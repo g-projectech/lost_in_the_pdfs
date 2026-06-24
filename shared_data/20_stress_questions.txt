@@ -1,0 +1,19 @@
+DOMANDE FATTE ALL'LLM
+
+PDF 1:
+- l'interpolazione che stiamo studiando è l'interpolazione di Lagrange? - 5 messaggi dal master prompt
+- cosa fa ones in Matlab? - 8 mess dal master prompt
+- usiamo ones cosi il software già saprà quanto spazio allocare? - 9 mess dal master prompt
+- polyfit e polyval sono funzioni che rispettivamente costruiscono e valutano il polinomio giusto? - 10 mess dal master prompt
+- quindi se usiamo più nodi creiamo oscillazioni spurie ai lati della funzione? - 14 mess dal master prompt
+- quindi con questi nodi di Chebychev costruiamo più nodi ai lati della funzione? - 16 mes dal master prompt
+- ma così la funzione non crea potenziali oscillazioni al centro? - 17 mess da master prompt
+
+PDF 2:
+- i breakpoint sono = nodi di interpolazione se abbiamo un polinomio a tratti di grado 1 e diversi se non si conosce il grado? - 24 mess da prompt master
+- 
+-
+-
+-
+-
+-

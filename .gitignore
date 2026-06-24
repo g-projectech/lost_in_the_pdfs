@@ -1,0 +1,8 @@
+# Python bytecode e cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File di sistema (Mac/Windows)
+.DS_Store
+Thumbs.db

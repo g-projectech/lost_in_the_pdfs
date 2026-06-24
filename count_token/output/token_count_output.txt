@@ -1,0 +1,6 @@
+python3 contaToken.py 
+File: 1Interpolazione.pdf | Parole: 5264 | Token (Gemini Pro): 12858
+File: 2Interpolazione_tratti.pdf | Parole: 4158 | Token (Gemini Pro): 9790
+File: 3Approssimazione.pdf | Parole: 3259 | Token (Gemini Pro): 7559
+----------------------------------------
+TOTALE CORPUS | Parole: 12681 | Token (Gemini Pro): 30207
