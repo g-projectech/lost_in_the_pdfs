@@ -1,6 +1,6 @@
 # Lost in the PDFs: Context Degradation and Parametric Hallucinations in LLM UIs
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21396858.svg)](https://doi.org/10.5281/zenodo.21396858)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22715138.svg)](https://doi.org/10.5281/zenodo.22715138)
 
 This repository contains the supplementary material, prompt strategies, and anonymized chat logs for the paper **"Lost in the PDFs: Context Degradation and Parametric Hallucinations in LLM UIs"**.
 
@@ -15,8 +15,8 @@ This study investigates the behavior of commercial web-based LLM interfaces (spe
 
 The full preprint is archived on Zenodo and openly available:
 
-- **Paper (PDF):** [Lost in the PDFs: Context Degradation and Parametric Hallucinations in LLM UIs](https://zenodo.org/records/21396858)
-- **DOI:** [10.5281/zenodo.21396858](https://doi.org/10.5281/zenodo.21396858)
+- **Paper (PDF):** [Lost in the PDFs: Context Degradation and Parametric Hallucinations in LLM UIs](https://zenodo.org/records/22715138)
+- **DOI:** [10.5281/zenodo.22715138](https://doi.org/10.5281/zenodo.22715138)
 - **Author:** Gabriele D'Iorio ([ORCID: 0009-0008-8752-9818](https://orcid.org/0009-0008-8752-9818)), University of Naples Parthenope
 - **License:** CC BY-NC-ND 4.0
 
@@ -28,8 +28,8 @@ The full preprint is archived on Zenodo and openly available:
   title        = {Lost in the PDFs: Context Degradation and Parametric Hallucinations in LLM UIs},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.21396858},
-  url          = {https://doi.org/10.5281/zenodo.21396858}
+  doi          = {10.5281/zenodo.22715138},
+  url          = {https://doi.org/10.5281/zenodo.22715138}
 }
 ```
 
